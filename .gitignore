@@ -1,9 +1,0 @@
-__pycache__/
-*.py[cod]
-db.sqlite3
-.local-secret-key
-.env
-
-.product-media/
-.video-media/
-.google-oauth-client.json
